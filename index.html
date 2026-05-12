@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divine Garden - Гүл дүкені</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f9f3ee; color: #333; }
+        header { background: #4a7c59; color: white; padding: 20px; text-align: center; }
+        header h1 { font-size: 2.5em; letter-spacing: 2px; }
+        header p { font-style: italic; margin-top: 5px; }
+        .hero { background: url('https://images.unsplash.com/photo-1490750967868-88aa4f44b0f7?w=1200') center/cover; height: 300px; display: flex; align-items: center; justify-content: center; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero h2 { font-size: 2em; }
+        .products { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 40px 20px; }
+        .card { background: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; text-align: center; padding: 20px; }
+        .card img { width: 100%; border-radius: 8px; }
+        .card h3 { margin: 15px 0 10px; color: #4a7c59; }
+        .card .price { font-weight: bold; color: #2d5a3d; }
+        .card button { background: #4a7c59; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px; }
+        .card button:hover { background: #3a6348; }
+        footer { background: #2d5a3d; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌸 Divine Garden</h1>
+        <p>Табиғи сұлулық сыйлаймыз</p>
+    </header>
+    <div class="hero">
+        <h2>Гүлдер әлеміне қош келдіңіз!</h2>
+    </div>
+    <section class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=400" alt="Раушан">
+            <h3>Қызыл раушан</h3>
+            <p class="price">5000 тг</p>
+            <button>Сатып алу</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=400" alt="Лала">
+            <h3>Ақ лалагүл</h3>
+            <p class="price">4500 тг</p>
+            <button>Сатып алу</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588623358444-5d2d0c4b9c1c?w=400" alt="Гүл шоғы">
+            <h3>Аралас букет</h3>
+            <p class="price">7000 тг</p>
+            <button>Сатып алу</button>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Divine Garden - Барлық құқықтар қорғалған</p>
+    </footer>
+</body>
+</html>
